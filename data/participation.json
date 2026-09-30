@@ -1,0 +1,87 @@
+[
+  {
+    "title": "Network Pentesting",
+    "event": "By Offenso Hackers Academy on 19/07/2025",
+    "image": "assets/certificates/participation-01.jpg"
+  },
+  {
+    "title": "Linux & Windows Security",
+    "event": "By Offenso Hackers Academy on 25/08/2025",
+    "image": "assets/certificates/participation-02.jpg"
+  },
+  {
+    "title": "Operation Beta",
+    "event": "By Offenso Hackers Academy on 04/09/2025",
+    "image": "assets/certificates/participation-03.jpg"
+  },
+  {
+    "title": "Bug Bounty Methodologies",
+    "event": "By Offenso Hackers Academy on 10/09/2025",
+    "image": "assets/certificates/participation-04.jpg"
+  },
+  {
+    "title": "Windows Subsystem for Linux",
+    "event": "By Offenso Hackers Academy on 12/10/2025",
+    "image": "assets/certificates/participation-05.jpg"
+  },
+  {
+    "title": "Web Foothold to RCE",
+    "event": "By Offenso Hackers Academy on 18/10/2025",
+    "image": "assets/certificates/participation-06.jpg"
+  },
+  {
+    "title": "AI-Driven Cybercrime",
+    "event": "By Offenso Hackers Academy on 25/10/2025",
+    "image": "assets/certificates/participation-07.jpg"
+  },
+  {
+    "title": "Cybersecurity Skilling Course",
+    "event": "By Tech Mahindra Foundation on 20/12/2025",
+    "image": "assets/certificates/participation-08.jpg"
+  },
+  {
+    "title": "Website Hacking & Defence",
+    "event": "By Offenso Hackers Academy on 28/12/2025",
+    "image": "assets/certificates/participation-09.jpg"
+  },
+  {
+    "title": "Zero to Hero",
+    "event": "By Offenso Hackers Academy on 18/04/2026",
+    "image": "assets/certificates/participation-10.jpg"
+  },
+  {
+    "title": "Prompt Injection",
+    "event": "By Offenso Hackers Academy on 16/05/2026",
+    "image": "assets/certificates/participation-11.jpg"
+  },
+  {
+    "title": "Cloud Hacking",
+    "event": "By Offenso Hackers Academy on 13/06/2026",
+    "image": "assets/certificates/participation-12.jpg"
+  },
+  {
+    "title": "Digital Forensics",
+    "event": "By Offenso Hackers Academy on 10/08/2026",
+    "image": "assets/certificates/participation-13.jpg"
+  },
+  {
+    "title": "Cybersecurity Careers",
+    "event": "By Offenso Hackers Academy on 22/08/2026",
+    "image": "assets/certificates/participation-14.jpg"
+  },
+  {
+    "title": "Cybersecurity: Where to Begin",
+    "event": "By Offenso Hackers Academy on 01/09/2026",
+    "image": "assets/certificates/participation-15.jpg"
+  },
+  {
+    "title": "Ethical Hacking Workshop",
+    "event": "By VaultofCodes on 13/09/2026",
+    "image": "assets/certificates/participation-16.jpg"
+  },
+  {
+    "title": "Online Safety",
+    "event": "By Offenso Hackers Academy on 16/09/2026",
+    "image": "assets/certificates/participation-17.jpg"
+  }
+]

@@ -1,0 +1,4 @@
+fetch("data/participation.json").then(r=>r.json()).then(items=>{
+const grid=document.getElementById("participation-grid");
+grid.innerHTML=items.map((x,i)=>`<article class="archive-card"><div class="archive-image"><img src="${x.image}" alt="${x.title}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="image-fallback"><span>ADD CERTIFICATE IMAGE</span><small>${x.image}</small></div></div><div class="archive-info"><span>PARTICIPATION CERTIFICATE · ${String(i+1).padStart(2,"0")}</span><h2>${x.title}</h2><p>${x.event}</p></div></article>`).join("");
+}).catch(console.error);
