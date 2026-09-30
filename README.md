@@ -1,6 +1,6 @@
 # 🌐 Personal Website
 
-This repository contains the source code for my personal portfolio website, built with **HTML**, **CSS**, and **JavaScript**. It showcases my projects, skills, and contact information through a clean, responsive, and lightweight design.
+This repository contains the source code for my personal portfolio website, built with **HTML**, **CSS**, and **JavaScript**. It showcases my skills, certificates and contact information through a clean, responsive, and lightweight design.
 
 ## ✨ Features
 
